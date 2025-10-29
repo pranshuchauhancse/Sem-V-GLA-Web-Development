@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Coming Soon</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html, body {
+      height: 100%;
+      font-family: sans-serif;
+      color: #ffffff;
+      background: #020458; /* Fallback if image fails */
+    }
+
+    .bg-section {
+      background-image: url("background.jpg");
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      text-align: center;
+      animation: fadeIn 1.5s ease-in-out;
+    }
+
+    h1 {
+      font-size: 55px;
+      font-weight: bold;
+      text-transform: uppercase;
+      letter-spacing: 4px;
+      animation: slideDown 1.3s ease-out;
+    }
+
+    p {
+      font-size: 22px;
+      margin-top: 10px;
+    }
+
+    .footer {
+      position: absolute;
+      bottom: 20px;
+      left: 20px;
+      font-size: 14px;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    @keyframes slideDown {
+      from { transform: translateY(-40px); opacity: 0; }
+      to { transform: translateY(0); opacity: 1; }
+    }
+  </style>
+
+</head>
+
+<body>
+
+  <div class="bg-section">
+    <h1>Coming Soon</h1>
+    <p>Something exciting is on the way...</p>
+    <p>3 Days Remaining</p>
+    <div class="footer">© 2025 Pranshu Chauhan</div>
+  </div>
+
+</body>
+</html>
