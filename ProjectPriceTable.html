@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Responsive Pricing Table</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --primary: #1e90ff;
+      --primary-dark: #0a74da;
+      --bg-light: #f5f7fa;
+      --text-dark: #333;
+      --card-bg: #ffffff;
+      --standard-bg: #eaf3ff;
+      --radius: 14px;
+      --transition: 0.3s ease;
+    }
+    *,*::before,*::after{box-sizing:border-box;}
+
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: var(--bg-light);
+      color: var(--text-dark);
+      line-height: 1.6;
+    }
+
+    .section-title {
+      text-align: center;
+      font-size: 2.5rem;
+      font-weight: 600;
+      color: #0a3d62;
+      margin: 40px 20px;
+    }
+
+    .pricing-container {
+      display: flex;
+      justify-content: center;
+      gap: 25px;
+      padding: 20px;
+      flex-wrap: wrap;
+    }
+
+    .pricing-card {
+      background: var(--card-bg);
+      border-radius: var(--radius);
+      box-shadow: 0 4px 10px rgba(0,0,0,0.12);
+      width: 320px;
+      padding: 35px 28px;
+      text-align: center;
+      transition: transform var(--transition), box-shadow var(--transition);
+      position: relative;
+    }
+
+    .pricing-card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 12px 24px rgba(0,0,0,0.18);
+    }
+
+    .plan-name {
+      font-size: 1.9rem;
+      margin-bottom: 12px;
+      color: #0a3d62;
+    }
+
+    .price {
+      font-size: 2.2rem;
+      font-weight: 600;
+      color: var(--primary);
+      margin: 0 0 25px;
+    }
+
+    .price span {
+      display: inline-block;
+      font-size: 1rem;
+      color: #666;
+      margin-left: 4px;
+    }
+
+    .features {
+      list-style: none;
+      padding: 0;
+      margin: 0 0 30px;
+    }
+
+    .features li {
+      padding: 10px 0;
+      border-bottom: 1px solid #eee;
+      font-size: 0.95rem;
+    }
+
+    .choose-btn {
+      background: var(--primary);
+      color: #fff;
+      border: none;
+      padding: 14px 30px;
+      border-radius: 30px;
+      font-size: 1rem;
+      cursor: pointer;
+      font-weight: 600;
+      transition: background var(--transition), transform var(--transition), box-shadow var(--transition);
+    }
+
+    .choose-btn:hover {
+      background: var(--primary-dark);
+      transform: scale(1.07);
+      box-shadow: 0 4px 12px rgba(30,144,255,0.4);
+    }
+
+    .choose-btn:focus {
+      outline: 2px solid var(--primary);
+      outline-offset: 3px;
+    }
+
+    .standard {
+      background: var(--standard-bg);
+      border: 2px solid var(--primary);
+      transform: scale(1.05);
+    }
+
+    .standard:hover {
+      box-shadow: 0 0 25px rgba(30,144,255,0.5);
+    }
+
+    .badge {
+      position: absolute;
+      top: 15px;
+      right: 15px;
+      background: var(--primary);
+      color: #fff;
+      padding: 6px 14px;
+      border-radius: 20px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      box-shadow: 0 3px 6px rgba(0,0,0,0.2);
+    }
+
+    @media (max-width: 768px) {
+      .pricing-container {
+        flex-direction: column;
+        align-items: center;
+      }
+      .pricing-card {
+        width: 90%;
+        margin-bottom: 25px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <section class="pricing-section">
+    <h1 class="section-title">Choose Your Plan</h1>
+
+    <div class="pricing-container">
+
+      <article class="pricing-card">
+        <h2 class="plan-name">Basic</h2>
+        <p class="price">$9.99 <span>/month</span></p>
+        <ul class="features">
+          <li>✔ 10 GB Storage</li>
+          <li>✔ Email Support</li>
+          <li>✔ 1 User</li>
+          <li>✔ Community Access</li>
+        </ul>
+        <button class="choose-btn">Choose Plan</button>
+      </article>
+
+      <article class="pricing-card standard">
+        <span class="badge">Most Popular</span>
+        <h2 class="plan-name">Standard</h2>
+        <p class="price">$19.99 <span>/month</span></p>
+        <ul class="features">
+          <li>✔ 50 GB Storage</li>
+          <li>✔ Priority Email Support</li>
+          <li>✔ Up to 5 Users</li>
+          <li>✔ Advanced Analytics</li>
+        </ul>
+        <button class="choose-btn">Choose Plan</button>
+      </article>
+
+      <article class="pricing-card">
+        <h2 class="plan-name">Premium</h2>
+        <p class="price">$29.99 <span>/month</span></p>
+        <ul class="features">
+          <li>✔ 200 GB Storage</li>
+          <li>✔ 24/7 Phone Support</li>
+          <li>✔ Unlimited Users</li>
+          <li>✔ Premium Analytics</li>
+        </ul>
+        <button class="choose-btn">Choose Plan</button>
+      </article>
+
+    </div>
+  </section>
+
+</body>
+</html>
